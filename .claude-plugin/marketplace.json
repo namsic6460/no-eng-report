@@ -1,0 +1,14 @@
+{
+  "name": "no-eng-report",
+  "description": "영어 최종 보고를 한국어로 다시 쓰게 하는 Claude Code / Codex 플러그인",
+  "owner": {
+    "name": "namsic"
+  },
+  "plugins": [
+    {
+      "name": "no-eng-report",
+      "source": "./plugins/no-eng-report",
+      "description": "AI의 최종 보고가 번역이 필요할 만큼 영어로 나오면, 한국어로 다시 보고하게 한다."
+    }
+  ]
+}

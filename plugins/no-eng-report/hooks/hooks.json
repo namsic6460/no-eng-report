@@ -1,0 +1,16 @@
+{
+  "description": "no-eng-report: 영어로 쓴 최종 보고를 한국어로 다시 쓰게 한다",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/check.mjs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

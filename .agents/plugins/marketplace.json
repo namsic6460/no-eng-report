@@ -1,0 +1,20 @@
+{
+  "name": "no-eng-report",
+  "interface": {
+    "displayName": "no-eng-report"
+  },
+  "plugins": [
+    {
+      "name": "no-eng-report",
+      "source": {
+        "source": "local",
+        "path": "./plugins/no-eng-report"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

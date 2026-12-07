@@ -1,0 +1,10 @@
+{
+  "name": "no-eng-report",
+  "version": "0.1.0",
+  "description": "AI의 최종 보고가 번역이 필요할 만큼 영어로 나오면, 멈추지 못하게 하고 한국어로 다시 보고하게 한다. 짧은 영어나 코드 위주 메시지는 통과.",
+  "author": {
+    "name": "namsic"
+  },
+  "license": "Unlicense",
+  "keywords": ["language", "korean", "hooks"]
+}
